@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="132" viewBox="0 0 900 132" role="img" aria-labelledby="title description">
+  <title id="title">Data Engineering | Applied AI and Machine Learning</title>
+  <desc id="description">An animated typing line highlights Python, SQL, Spark and the search for a six-month internship.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0B1830"/>
+      <stop offset="100%" stop-color="#163A42"/>
+    </linearGradient>
+    <clipPath id="typing"><rect class="reveal" x="30" y="67" width="750" height="38"/></clipPath>
+    <style>
+      .reveal { animation: type 6.5s steps(46,end) infinite; }
+      .cursor { animation: cursor 6.5s steps(46,end) infinite, blink 0.9s steps(1,end) infinite; }
+      @keyframes type { 0% { width: 0px; } 55%, 90% { width: 750px; } 100% { width: 750px; } }
+      @keyframes cursor { 0% { transform: translateX(0px); } 55%, 100% { transform: translateX(750px); } }
+      @keyframes blink { 0%, 45% { opacity: 1; } 46%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .reveal { animation: none; } .cursor { animation: none; opacity: 0; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="898" height="130" rx="14" fill="url(#background)" stroke="#2B5362" stroke-width="2"/>
+  <rect x="30" y="30" width="5" height="26" rx="2.5" fill="#6EE7D8"/>
+  <text x="46" y="51" fill="#F2F9FF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Data Engineering · Applied AI &amp; Machine Learning</text>
+  <text x="30" y="93" fill="#7BECDD" font-family="monospace" font-size="20" textLength="750" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">Python · SQL · Spark · Seeking a 6-month internship</text>
+  <rect class="cursor" x="32" y="73" width="3" height="26" rx="1" fill="#B5FFF3"/>
+</svg>
