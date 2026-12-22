@@ -13,7 +13,7 @@
 
 I am a data science master's student with previous experience as a Big Data Engineer and Software Engineer. I enjoy building reliable data pipelines, integrating machine learning models into applications, and turning complex datasets into useful insights.
 
-My focus is **data engineering, AI/ML engineering, analytics and the infrastructure that powers intelligent systems**. I am currently deepening my knowledge of cloud data platforms, MLOps, LLMs and retrieval-augmented generation.
+My focus is **data engineering, AI/ML engineering, analytics and reliable data infrastructure**. I bring hands-on experience across data ingestion, transformation, quality validation, model evaluation and application integration.
 
 ## 💼 Professional experience
 
@@ -36,7 +36,6 @@ My focus is **data engineering, AI/ML engineering, analytics and the infrastruct
 | Machine learning | scikit-learn, PyTorch, TensorFlow, BERT, pandas, NumPy |
 | Software & APIs | FastAPI, Streamlit, .NET Core, React, Git |
 | Analytics & monitoring | Power BI, Tableau, Grafana, Excel |
-| Developing skills | Docker, cloud data platforms, MLOps, LLMs and RAG |
 
 ## 📂 Selected projects
 
