@@ -1,19 +1,21 @@
 # Brahma Reddy Maddireddy 👋
 
-**Data Engineer | Applied AI & Machine Learning | MSc Data Science, EPITA**
+### Data Engineer • Applied AI & Machine Learning • MSc Data Science, EPITA
+
+**2+ years of professional Big Data engineering experience** working with Spark, Python, SQL, Hadoop and ETL pipelines.
 
 📍 Toulouse, France · Open to opportunities across the European Union  
 🎓 MSc Computer Science, Data Science specialization, EPITA, Paris  
 🚀 Available for a six-month end-of-studies internship (convention de stage)  
 📧 [maddireddy218@gmail.com](mailto:maddireddy218@gmail.com) · [LinkedIn](https://www.linkedin.com/in/brahmareddymaddireddy/)
 
-## About me
+## 🚀 About me
 
 I am a data science master's student with previous experience as a Big Data Engineer and Software Engineer. I enjoy building reliable data pipelines, integrating machine learning models into applications, and turning complex datasets into useful insights.
 
 My focus is **data engineering, AI/ML engineering, analytics and the infrastructure that powers intelligent systems**. I am currently deepening my knowledge of cloud data platforms, MLOps, LLMs and retrieval-augmented generation.
 
-## Experience
+## 💼 Professional experience
 
 ### Big Data Engineer — PERE Solutions | Hyderabad, India
 **Aug 2022 – Sep 2024**
@@ -25,7 +27,7 @@ My focus is **data engineering, AI/ML engineering, analytics and the infrastruct
 - Developed and optimized backend components with Python and SQL.
 - Contributed to Agile software development, testing and bug resolution.
 
-## Technical skills
+## 🛠️ Technical skills
 
 | Area | Technologies |
 | --- | --- |
@@ -36,7 +38,7 @@ My focus is **data engineering, AI/ML engineering, analytics and the infrastruct
 | Analytics & monitoring | Power BI, Tableau, Grafana, Excel |
 | Developing skills | Docker, cloud data platforms, MLOps, LLMs and RAG |
 
-## Selected projects
+## 📂 Selected projects
 
 ### Academic projects
 
@@ -49,7 +51,7 @@ My focus is **data engineering, AI/ML engineering, analytics and the infrastruct
 - **[Connected Fleet Reconciliation](projects/connected-fleet-reconciliation/)** · Python and SQLite validation and reconciliation of synthetic asset, SIM, customer and invoice records, with nine anomaly rules, five automated tests, and an interview walkthrough.
 - **[Document Retrieval Lab](projects/document-retrieval-lab/)** · Offline Python document retrieval, keyword and concept-expanded ranking, source citations, abstention and reproducible evaluation on synthetic examples.
 
-## Education
+## 🎓 Education
 
 - MSc Computer Science, Data Science — EPITA, France (in progress)
 - Postgraduate Diploma, Data Science — Teesside University, United Kingdom
@@ -59,6 +61,6 @@ My focus is **data engineering, AI/ML engineering, analytics and the infrastruct
 
 English (fluent) · French (B2) · Telugu · Hindi
 
-## Connect
+## 🤝 Let's connect
 
 [LinkedIn](https://www.linkedin.com/in/brahmareddymaddireddy/) · [Email](mailto:maddireddy218@gmail.com) · [GitHub](https://github.com/BRAHMAREDDY-MADDIREDDY)
