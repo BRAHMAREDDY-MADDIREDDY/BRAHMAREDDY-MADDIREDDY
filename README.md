@@ -2,18 +2,18 @@
 
 ### Data Engineer • Applied AI & Machine Learning • MSc Data Science, EPITA
 
-**2+ years of professional Big Data engineering experience** working with Spark, Python, SQL, Hadoop and ETL pipelines.
+**7+ years of professional software and data engineering experience, including 2+ years in Big Data.** Core strengths: Spark, Python, SQL, ETL and data quality.
 
 📍 Toulouse, France · Open to opportunities across the European Union  
 🎓 MSc Computer Science, Data Science specialization, EPITA, Paris  
-🚀 Available for a six-month end-of-studies internship (convention de stage)  
+🚀 Available immediately for a six-month end-of-studies internship (convention de stage)  
 📧 [maddireddy218@gmail.com](mailto:maddireddy218@gmail.com) · [LinkedIn](https://www.linkedin.com/in/brahmareddymaddireddy/)
 
 ## 🚀 About me
 
-I am a data science master's student with previous experience as a Big Data Engineer and Software Engineer. I enjoy building reliable data pipelines, integrating machine learning models into applications, and turning complex datasets into useful insights.
+I am an EPITA data science master's student with industry experience spanning software development and distributed data engineering. My work combines scalable data ingestion and transformation, quality validation, model evaluation and application integration.
 
-My focus is **data engineering, AI/ML engineering, analytics and reliable data infrastructure**. I bring hands-on experience across data ingestion, transformation, quality validation, model evaluation and application integration.
+I am interested in roles where reliable data infrastructure and applied AI solve real business problems.
 
 ## 💼 Professional experience
 
@@ -45,16 +45,16 @@ My focus is **data engineering, AI/ML engineering, analytics and reliable data i
 - **[Freelancer Project Recommendation System](https://github.com/BRAHMAREDDY-MADDIREDDY/Freelancer-Project-Recommendation-System)** · Evaluated content-based recommendation using BERT and neural collaborative filtering (NCF), including a hybrid model.
 - **Job Classification and Prediction MVP** · Compared RNN, LSTM and BERT models for job classification and integrated a model into a Streamlit application with FastAPI and PostgreSQL.
 
-### AI-assisted portfolio learning prototypes
+### Additional portfolio projects (AI-assisted)
 
 - **[Connected Fleet Reconciliation](projects/connected-fleet-reconciliation/)** · Python and SQLite validation and reconciliation of synthetic asset, SIM, customer and invoice records, with nine anomaly rules, five automated tests, and an interview walkthrough.
 - **[Document Retrieval Lab](projects/document-retrieval-lab/)** · Offline Python document retrieval, keyword and concept-expanded ranking, source citations, abstention and reproducible evaluation on synthetic examples.
 
 ## 🎓 Education
 
-- MSc Computer Science, Data Science — EPITA, France (in progress)
-- Postgraduate Diploma, Data Science — Teesside University, United Kingdom
-- B.Tech Computer Science & Engineering — JNTU Kakinada, India
+- **MSc Computer Science, Data Science** — EPITA, France (Sep 2024 – present)
+- **Postgraduate Diploma, Data Science** — Teesside University, United Kingdom (Sep 2021 – Jun 2022)
+- **B.Tech Computer Science & Engineering** — JNTU Kakinada, India (2012 – 2016)
 
 ## Languages
 
