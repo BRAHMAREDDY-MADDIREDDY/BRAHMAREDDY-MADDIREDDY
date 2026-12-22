@@ -1,72 +1,64 @@
-# 👋 Hi there! I'm Brahma Reddy Maddireddy  
+# Brahma Reddy Maddireddy 👋
 
-🎓 Master’s Student in Data Science @ EPITA, Paris  
-📊 Aspiring Data Scientist | Data Analyst | AI & ML Enthusiast  
-🌍 Open to Internship Opportunities in Europe (France, Luxembourg, Germany, Netherlands, Belgium, Switzerland, Italy)  
+**Data Engineer | Applied AI & Machine Learning | MSc Data Science, EPITA**
 
----
+📍 Toulouse, France · Open to opportunities across the European Union  
+🎓 MSc Computer Science, Data Science specialization, EPITA, Paris  
+🚀 Available for a six-month end-of-studies internship (convention de stage)  
+📧 [maddireddy218@gmail.com](mailto:maddireddy218@gmail.com) · [LinkedIn](https://www.linkedin.com/in/brahmareddymaddireddy/)
 
-## 🚀 About Me  
+## About me
 
-I’m passionate about transforming data into meaningful insights and building intelligent systems that create value.  
-With experience in Machine Learning, Data Visualization, and ETL automation, I enjoy solving business problems using data-driven approaches.  
+I am a data science master's student with previous experience as a Big Data Engineer and Software Engineer. I enjoy building reliable data pipelines, integrating machine learning models into applications, and turning complex datasets into useful insights.
 
-🌱 Currently learning: Deep Learning, NLP, and LLMs (Large Language Models)  
-💬 Ask me about: Data Science, Machine Learning, SQL, Streamlit Apps, and Python Automation  
-📫 Reach me at: **maddireddy218@gmail.com.com**  
+My focus is **data engineering, AI/ML engineering, analytics and the infrastructure that powers intelligent systems**. I am currently deepening my knowledge of cloud data platforms, MLOps, LLMs and retrieval-augmented generation.
 
----
+## Experience
 
-## 💼 Experience  
+### Big Data Engineer — PERE Solutions | Hyderabad, India
+**Aug 2022 – Sep 2024**
+- Developed and automated distributed ETL pipelines using Apache Spark, Hive and Hadoop.
+- Implemented data quality checks and workflow automation; contributed to reporting and dashboards.
 
-### 🔹 Software Engineer – SoftBriz, Hyderabad, India (Jun 2016 – Aug 2021)
-- Developed and optimized backend components with Python and SQL; contributed to Agile development and testing.
+### Software Engineer — SoftBriz | Hyderabad, India
+**Jun 2016 – Aug 2021**
+- Developed and optimized backend components with Python and SQL.
+- Contributed to Agile software development, testing and bug resolution.
 
-### 🔹 Big Data Engineer – PERE Solutions, Hyderabad, India (Aug 2022 – Sep 2024)
-- Automated ETL workflows with Spark, Hive and Hadoop.
-- Implemented data quality checks and pipeline automation; contributed to reporting and dashboards.
+## Technical skills
 
----
+| Area | Technologies |
+| --- | --- |
+| Data engineering | Python, SQL, PySpark, Spark, Hadoop, Hive, Airflow, ETL, Great Expectations |
+| Databases | PostgreSQL, MySQL, SQLite |
+| Machine learning | scikit-learn, PyTorch, TensorFlow, BERT, pandas, NumPy |
+| Software & APIs | FastAPI, Streamlit, .NET Core, React, Git |
+| Analytics & monitoring | Power BI, Tableau, Grafana, Excel |
+| Developing skills | Docker, cloud data platforms, MLOps, LLMs and RAG |
 
-## 🧰 Skills  
+## Selected projects
 
-**Languages**  
-Python | SQL | R | Bash  
+### Academic projects
 
-**Libraries & Frameworks**  
-Pandas | NumPy | Scikit-learn | TensorFlow | PyTorch | NLTK | spaCy | Matplotlib | Seaborn  
+- **[Water Quality Prediction — ML Pipeline](https://github.com/BRAHMAREDDY-MADDIREDDY/D.S.P_PROJECT)** · Environmental data preparation, validation and ML pipeline orchestration with Airflow, Great Expectations, PostgreSQL, FastAPI, Streamlit and Grafana.
+- **[Freelancer Project Recommendation System](https://github.com/BRAHMAREDDY-MADDIREDDY/Freelancer-Project-Recommendation-System)** · Evaluated content-based recommendation using BERT and neural collaborative filtering (NCF), including a hybrid model.
+- **Job Classification and Prediction MVP** · Compared RNN, LSTM and BERT models for job classification and integrated a model into a Streamlit application with FastAPI and PostgreSQL.
 
-**Tools & Platforms**  
-Streamlit | Docker | Tableau | Power BI | Git | DBeaver | VS Code | PgAdmin  
+### AI-assisted portfolio learning prototypes
 
-**Databases**  
-PostgreSQL | MySQL | SQLite  
+- **[Connected Fleet Reconciliation](projects/connected-fleet-reconciliation/)** · Python and SQLite validation and reconciliation of synthetic asset, SIM, customer and invoice records, with nine anomaly rules, five automated tests, and an interview walkthrough.
+- **[Document Retrieval Lab](projects/document-retrieval-lab/)** · Offline Python document retrieval, keyword and concept-expanded ranking, source citations, abstention and reproducible evaluation on synthetic examples.
 
----
+## Education
 
-## 📊 Projects  
+- MSc Computer Science, Data Science — EPITA, France (in progress)
+- Postgraduate Diploma, Data Science — Teesside University, United Kingdom
+- B.Tech Computer Science & Engineering — JNTU Kakinada, India
 
-- 🔗 **[Connected Fleet Reconciliation](projects/connected-fleet-reconciliation/)** – AI-assisted learning prototype: Python and SQL validation, asset/SIM/customer/invoice reconciliation, deterministic exception reports, synthetic fixtures and reproducible tests.  
+## Languages
 
-- 🔎 **[Document Retrieval Lab](projects/document-retrieval-lab/)** – Offline Python document retrieval, keyword and concept-expanded ranking, source citations, abstention and reproducible evaluation on synthetic examples.  
-- 🧩 **[Freelancer Job Prediction App](#)** – Hybrid ML model combining BERT + NCF for personalized job recommendations.  
-- 📈 **[Data Quiz & Leaderboard App](#)** – Gamified Streamlit app with data challenges, scoring, and ranking.  
-- ⚙️ **[ETL Data Pipeline Automation](#)** – Automated ETL pipeline for CSV-to-SQL data ingestion using Python.  
-- 💬 **[NLP Text Analysis](#)** – Performed sentiment analysis and keyword extraction on job descriptions.  
-- 📊 **[Dashboard Visualization](#)** – Designed dynamic Tableau & Power BI dashboards for data storytelling.  
+English (fluent) · French (B2) · Telugu · Hindi
 
----
+## Connect
 
-## 📈 GitHub Stats  
-
-![Brahma's GitHub stats](https://github-readme-stats.vercel.app/api?username=BRAHMAREDDY-MADDIREDDY&show_icons=true&theme=tokyonight)
-
----
-
-## 🌐 Connect with Me  
-
-[💼 LinkedIn](https://www.linkedin.com/in/brahmareddymaddireddy/)  
-[📧 Email](mailto:brahmareddymaddireddy2024@gmail.com)  
-[💻 GitHub](https://github.com/BRAHMAREDDY-MADDIREDDY)  
-
----
+[LinkedIn](https://www.linkedin.com/in/brahmareddymaddireddy/) · [Email](mailto:maddireddy218@gmail.com) · [GitHub](https://github.com/BRAHMAREDDY-MADDIREDDY)
