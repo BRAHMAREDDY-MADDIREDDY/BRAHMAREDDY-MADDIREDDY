@@ -9,7 +9,7 @@
 📍 Toulouse, France | 🎓 EPITA, Paris | 🚀 **Available for a six-month internship / stage de fin d'études**  
 🌍 France & European Union | 🇫🇷 Français B2 · 🇬🇧 English (fluent)
 
-[🌐 Portfolio & live demos](https://brahma-reddy-data-ai.placidember65.chatgpt.site) · [✉️ Email](mailto:maddireddy218@gmail.com) · [💼 LinkedIn](https://www.linkedin.com/in/brahmareddymaddireddy/) · [🇫🇷 Français](#-français) · [🇬🇧 English](#-english)
+[🌐 Portfolio & live demos](https://brahmareddy-maddireddy.github.io) · [✉️ Email](mailto:maddireddy218@gmail.com) · [💼 LinkedIn](https://www.linkedin.com/in/brahmareddymaddireddy/) · [🇫🇷 Français](#-français) · [🇬🇧 English](#-english)
 
 ---
 
