@@ -46,6 +46,8 @@ PostgreSQL | MySQL | SQLite
 
 ## 📊 Projects  
 
+- 🔗 **[Connected Fleet Reconciliation](projects/connected-fleet-reconciliation/)** – AI-assisted learning prototype: Python and SQL validation, asset/SIM/customer/invoice reconciliation, deterministic exception reports, synthetic fixtures and reproducible tests.  
+
 - 🔎 **[Document Retrieval Lab](projects/document-retrieval-lab/)** – Offline Python document retrieval, keyword and concept-expanded ranking, source citations, abstention and reproducible evaluation on synthetic examples.  
 - 🧩 **[Freelancer Job Prediction App](#)** – Hybrid ML model combining BERT + NCF for personalized job recommendations.  
 - 📈 **[Data Quiz & Leaderboard App](#)** – Gamified Streamlit app with data challenges, scoring, and ranking.  
