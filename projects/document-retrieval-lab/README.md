@@ -1,3 +1,5 @@
+> **Current project repository:** [document-retrieval-lab](https://github.com/BRAHMAREDDY-MADDIREDDY/document-retrieval-lab). This folder is preserved for existing links; follow the standalone repository for the project.
+
 # Document Retrieval Lab
 **AI-assisted prototype** · Python standard library only · Runs offline
 
