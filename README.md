@@ -19,15 +19,12 @@ With experience in Machine Learning, Data Visualization, and ETL automation, I e
 
 ## 💼 Experience  
 
-### 🔹 Data Analyst Intern – SoftBiz Tech,  
-- Developed automated dashboards using Python (Pandas, Plotly) to monitor KPIs and performance metrics.  
-- Cleaned and transformed large datasets, reducing data processing time by **30%**.  
-- Designed SQL queries for data validation and reporting, improving accuracy by **25%**.  
+### 🔹 Software Engineer – SoftBriz, Hyderabad, India (Jun 2016 – Aug 2021)
+- Developed and optimized backend components with Python and SQL; contributed to Agile development and testing.
 
-### 🔹 Data Application Developer – Pere Solutions  
-- Built and deployed ML-based APIs for data classification and job recommendation systems.  
-- Enhanced system performance by **40%** through optimized data pipelines using Python and PostgreSQL.  
-- Collaborated with cross-functional teams to automate ETL workflows and ensure high data reliability.  
+### 🔹 Big Data Engineer – PERE Solutions, Hyderabad, India (Aug 2022 – Sep 2024)
+- Automated ETL workflows with Spark, Hive and Hadoop.
+- Implemented data quality checks and pipeline automation; contributed to reporting and dashboards.
 
 ---
 
@@ -49,6 +46,7 @@ PostgreSQL | MySQL | SQLite
 
 ## 📊 Projects  
 
+- 🔎 **[Document Retrieval Lab](projects/document-retrieval-lab/)** – Offline Python document retrieval, keyword and concept-expanded ranking, source citations, abstention and reproducible evaluation on synthetic examples.  
 - 🧩 **[Freelancer Job Prediction App](#)** – Hybrid ML model combining BERT + NCF for personalized job recommendations.  
 - 📈 **[Data Quiz & Leaderboard App](#)** – Gamified Streamlit app with data challenges, scoring, and ranking.  
 - ⚙️ **[ETL Data Pipeline Automation](#)** – Automated ETL pipeline for CSV-to-SQL data ingestion using Python.  
