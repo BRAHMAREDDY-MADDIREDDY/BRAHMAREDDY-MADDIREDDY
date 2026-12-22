@@ -13,7 +13,7 @@ With experience in Machine Learning, Data Visualization, and ETL automation, I e
 
 🌱 Currently learning: Deep Learning, NLP, and LLMs (Large Language Models)  
 💬 Ask me about: Data Science, Machine Learning, SQL, Streamlit Apps, and Python Automation  
-📫 Reach me at: **brahmareddymaddireddy2024@gmail.com**  
+📫 Reach me at: **maddireddy218@gmail.com.com**  
 
 ---
 
