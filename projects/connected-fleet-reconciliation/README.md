@@ -1,3 +1,5 @@
+> **Current project repository:** [connected-fleet-reconciliation](https://github.com/BRAHMAREDDY-MADDIREDDY/connected-fleet-reconciliation). This folder is preserved for existing links; follow the standalone repository for the project.
+
 # Connected Fleet Reconciliation
 
 An AI-assisted learning prototype that reconciles device, SIM, customer and invoice records across four invented sources. Given a billing month, it produces a JSON exception report with a source identifier for every finding. It does not repair or change records.
