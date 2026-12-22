@@ -2,6 +2,8 @@
 
 ### Data Engineer · Applied AI & Machine Learning · MSc Data Science @ EPITA
 
+![Animated typing banner: Python, SQL, Spark and six-month internship](assets/portfolio-banner.svg)
+
 **7+ years in software & data engineering · 2+ years in Big Data · Python · SQL · Spark**
 
 📍 Toulouse, France | 🎓 EPITA, Paris | 🚀 **Available for a six-month internship / stage de fin d'études**  
