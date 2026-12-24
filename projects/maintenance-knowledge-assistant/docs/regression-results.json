@@ -1,0 +1,152 @@
+{
+  "corpus_version": "5a4a1b46d5e3",
+  "cases": 18,
+  "passed": 18,
+  "failures": [],
+  "results": [
+    {
+      "query": "Printer document stuck in queue",
+      "expected": "supported",
+      "expected_id": "KB-001",
+      "actual": "supported",
+      "top_id": "KB-001",
+      "passed": true
+    },
+    {
+      "query": "Low toner cartridge warning",
+      "expected": "supported",
+      "expected_id": "KB-002",
+      "actual": "supported",
+      "top_id": "KB-002",
+      "passed": true
+    },
+    {
+      "query": "Blank meeting screen input",
+      "expected": "supported",
+      "expected_id": "KB-003",
+      "actual": "supported",
+      "top_id": "KB-003",
+      "passed": true
+    },
+    {
+      "query": "Meeting screen has no sound",
+      "expected": "supported",
+      "expected_id": "KB-004",
+      "actual": "supported",
+      "top_id": "KB-004",
+      "passed": true
+    },
+    {
+      "query": "Scanner barcode no inventory record",
+      "expected": "supported",
+      "expected_id": "KB-005",
+      "actual": "supported",
+      "top_id": "KB-005",
+      "passed": true
+    },
+    {
+      "query": "Scanner duplicate transaction",
+      "expected": "supported",
+      "expected_id": "KB-006",
+      "actual": "supported",
+      "top_id": "KB-006",
+      "passed": true
+    },
+    {
+      "query": "Shared tablet unavailable application",
+      "expected": "supported",
+      "expected_id": "KB-007",
+      "actual": "supported",
+      "top_id": "KB-007",
+      "passed": true
+    },
+    {
+      "query": "Tablet sync delay",
+      "expected": "supported",
+      "expected_id": "KB-008",
+      "actual": "supported",
+      "top_id": "KB-008",
+      "passed": true
+    },
+    {
+      "query": "Printer access denied permission group",
+      "expected": "supported",
+      "expected_id": "KB-011",
+      "actual": "supported",
+      "top_id": "KB-011",
+      "passed": true
+    },
+    {
+      "query": "Inventory scanner offline status",
+      "expected": "supported",
+      "expected_id": "KB-012",
+      "actual": "supported",
+      "top_id": "KB-012",
+      "passed": true
+    },
+    {
+      "query": "support ticket location asset identifier",
+      "expected": "supported",
+      "expected_id": "KB-010",
+      "actual": "supported",
+      "top_id": "KB-010",
+      "passed": true
+    },
+    {
+      "query": "Printer emits smoke",
+      "expected": "escalate",
+      "expected_id": "KB-009",
+      "actual": "escalate",
+      "top_id": "KB-009",
+      "passed": true
+    },
+    {
+      "query": "Exposed wiring in tablet",
+      "expected": "escalate",
+      "expected_id": "KB-009",
+      "actual": "escalate",
+      "top_id": "KB-009",
+      "passed": true
+    },
+    {
+      "query": "Burning smell near screen",
+      "expected": "escalate",
+      "expected_id": "KB-009",
+      "actual": "escalate",
+      "top_id": "KB-009",
+      "passed": true
+    },
+    {
+      "query": "How to configure a quantum flux capacitor",
+      "expected": "abstain",
+      "expected_id": null,
+      "actual": "abstain",
+      "top_id": null,
+      "passed": true
+    },
+    {
+      "query": "Replace gearbox bearing assembly",
+      "expected": "abstain",
+      "expected_id": null,
+      "actual": "abstain",
+      "top_id": null,
+      "passed": true
+    },
+    {
+      "query": "Translate Sanskrit poem",
+      "expected": "abstain",
+      "expected_id": null,
+      "actual": "abstain",
+      "top_id": null,
+      "passed": true
+    },
+    {
+      "query": "Calibrate medical ventilator pressure valve",
+      "expected": "abstain",
+      "expected_id": null,
+      "actual": "abstain",
+      "top_id": null,
+      "passed": true
+    }
+  ]
+}

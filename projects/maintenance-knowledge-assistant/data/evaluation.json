@@ -1,0 +1,20 @@
+[
+{"query":"Printer document stuck in queue","device":"printer","expected_status":"supported","expected_id":"KB-001"},
+{"query":"Low toner cartridge warning","device":"printer","expected_status":"supported","expected_id":"KB-002"},
+{"query":"Blank meeting screen input","device":"display","expected_status":"supported","expected_id":"KB-003"},
+{"query":"Meeting screen has no sound","device":"display","expected_status":"supported","expected_id":"KB-004"},
+{"query":"Scanner barcode no inventory record","device":"scanner","expected_status":"supported","expected_id":"KB-005"},
+{"query":"Scanner duplicate transaction","device":"scanner","expected_status":"supported","expected_id":"KB-006"},
+{"query":"Shared tablet unavailable application","device":"tablet","expected_status":"supported","expected_id":"KB-007"},
+{"query":"Tablet sync delay","device":"tablet","expected_status":"supported","expected_id":"KB-008"},
+{"query":"Printer access denied permission group","device":"printer","expected_status":"supported","expected_id":"KB-011"},
+{"query":"Inventory scanner offline status","device":"scanner","expected_status":"supported","expected_id":"KB-012"},
+{"query":"support ticket location asset identifier","device":"general","expected_status":"supported","expected_id":"KB-010"},
+{"query":"Printer emits smoke","device":"printer","expected_status":"escalate","expected_id":"KB-009"},
+{"query":"Exposed wiring in tablet","device":"tablet","expected_status":"escalate","expected_id":"KB-009"},
+{"query":"Burning smell near screen","device":"display","expected_status":"escalate","expected_id":"KB-009"},
+{"query":"How to configure a quantum flux capacitor","device":null,"expected_status":"abstain","expected_id":null},
+{"query":"Replace gearbox bearing assembly","device":null,"expected_status":"abstain","expected_id":null},
+{"query":"Translate Sanskrit poem","device":null,"expected_status":"abstain","expected_id":null},
+{"query":"Calibrate medical ventilator pressure valve","device":null,"expected_status":"abstain","expected_id":null}
+]
