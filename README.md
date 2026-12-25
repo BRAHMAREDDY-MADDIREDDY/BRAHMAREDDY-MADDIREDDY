@@ -25,6 +25,7 @@ Je recherche un stage de fin d’études de six mois, disponible immédiatement,
 
 | Projet | Approche et résultats |
 | --- | --- |
+| [Retail Demand Forecasting Lab](https://github.com/BRAHMAREDDY-MADDIREDDY/BRAHMAREDDY-MADDIREDDY/tree/main/projects/retail-demand-forecast-lab) | Prévision journalière sur données synthétiques, comparaison baseline saisonnière/Ridge, validation chronologique, simulation de réapprovisionnement et 14 tests. |
 | [Maintenance Knowledge Assistant](https://github.com/BRAHMAREDDY-MADDIREDDY/BRAHMAREDDY-MADDIREDDY/tree/main/projects/maintenance-knowledge-assistant) | Prototype full-stack FastAPI/React/SQLite sur corpus fictif : citations, abstention, retour utilisateur, métriques ; 23 tests et 18 cas de régression. |
 | [💧 Water Quality Prediction](https://github.com/BRAHMAREDDY-MADDIREDDY/D.S.P_PROJECT) | Pipeline ML de qualité de l'eau : Random Forest, validation des données, FastAPI, PostgreSQL, Streamlit. Le projet académique couvre également Airflow, Great Expectations et Grafana. |
 | [🎯 Freelancer Recommendation System](https://github.com/BRAHMAREDDY-MADDIREDDY/Freelancer-Project-Recommendation-System) | Recommandation personnalisée : embeddings BERT, filtrage collaboratif neuronal (NCF), fusion hybride et API. |
@@ -34,7 +35,7 @@ Je recherche un stage de fin d’études de six mois, disponible immédiatement,
 | [🔎 Document Retrieval Lab](https://github.com/BRAHMAREDDY-MADDIREDDY/document-retrieval-lab) | Comparaison TF-IDF lexical et enrichissement par synonymes, citations et abstention ; Hit@3 de 0,50 à 1,00 sur un petit jeu synthétique de démonstration. [Évaluation reproductible](https://github.com/BRAHMAREDDY-MADDIREDDY/document-retrieval-lab#readme). |
 | [🏡 House Price Modeling](https://github.com/BRAHMAREDDY-MADDIREDDY/dsp-brahmareddy-maddireddy) | Random Forest Regression, prétraitement, évaluation et sauvegarde des artefacts pour l’inférence. |
 
-Maintenance Knowledge Assistant, Migration Parity, Incremental Warehouse, Connected Fleet et Document Retrieval sont des prototypes réalisés avec assistance IA sur données synthétiques ; les résultats concernent ces démonstrations, pas des systèmes de production.
+Retail Demand Forecasting Lab, Maintenance Knowledge Assistant, Migration Parity, Incremental Warehouse, Connected Fleet et Document Retrieval sont des prototypes réalisés avec assistance IA sur données synthétiques ; les résultats concernent ces démonstrations, pas des systèmes de production.
 
 ### Expérience professionnelle
 
@@ -60,6 +61,7 @@ I'm available immediately for a six-month end-of-studies internship and interest
 
 | Project | Approach and evidence |
 | --- | --- |
+| [Retail Demand Forecasting Lab](https://github.com/BRAHMAREDDY-MADDIREDDY/BRAHMAREDDY-MADDIREDDY/tree/main/projects/retail-demand-forecast-lab) | Synthetic one-day-ahead seasonal baseline vs Ridge, chronological validation, replenishment simulation, 14 tests. |
 | [Maintenance Knowledge Assistant](https://github.com/BRAHMAREDDY-MADDIREDDY/BRAHMAREDDY-MADDIREDDY/tree/main/projects/maintenance-knowledge-assistant) | Full-stack FastAPI/React/SQLite prototype with synthetic support corpus, citations, abstention, feedback, telemetry, 23 tests and 18 regression cases. |
 | [🧪 Migration Parity Validator](https://github.com/BRAHMAREDDY-MADDIREDDY/migration-parity-validator) | Python/SQLite validation of business grain, duplicate keys, row differences and month/market aggregates; 12 tests on synthetic data. |
 | [🔄 Incremental Warehouse Lab](https://github.com/BRAHMAREDDY-MADDIREDDY/incremental-warehouse-lab) | Bronze/silver/gold pipeline, idempotent reruns, late corrections, aggregate audit and transactions; 11 tests on synthetic data. |
@@ -69,7 +71,7 @@ I'm available immediately for a six-month end-of-studies internship and interest
 | [🔎 Document Retrieval Lab](https://github.com/BRAHMAREDDY-MADDIREDDY/document-retrieval-lab) | Lexical vs concept-expanded TF-IDF retrieval, source citations and abstention; Hit@3 improved from 0.50 to 1.00 on a small synthetic demonstration dataset. [Reproduce evaluation](https://github.com/BRAHMAREDDY-MADDIREDDY/document-retrieval-lab#readme). |
 | [🏡 House Price Modeling](https://github.com/BRAHMAREDDY-MADDIREDDY/dsp-brahmareddy-maddireddy) | Random Forest regression, preprocessing, model evaluation and saved artifacts for inference. |
 
-Maintenance Knowledge Assistant, Migration Parity, Incremental Warehouse, Connected Fleet and Document Retrieval are AI-assisted prototypes using synthetic data; their reported results are demonstration results, not production benchmarks.
+Retail Demand Forecasting Lab, Maintenance Knowledge Assistant, Migration Parity, Incremental Warehouse, Connected Fleet and Document Retrieval are AI-assisted prototypes using synthetic data; their reported results are demonstration results, not production benchmarks.
 
 ### Professional experience
 
